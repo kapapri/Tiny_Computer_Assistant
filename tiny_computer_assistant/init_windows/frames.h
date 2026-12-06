@@ -1,3 +1,4 @@
+// collection of frames for the computer face, moving around and blinking from time to time
 #pragma once
 #include <Arduino.h>
 
